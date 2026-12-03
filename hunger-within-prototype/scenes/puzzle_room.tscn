@@ -1,3 +1,30 @@
 [gd_scene format=3 uid="uid://yysy027suu0n"]
 
+[sub_resource type="CircleShape2D" id="CircleShape2D_b8d81"]
+
 [node name="PuzzleRoom" type="Node2D" unique_id=1304576596]
+
+[node name="Stone" type="CharacterBody2D" parent="." unique_id=508340810]
+
+[node name="Sprite2D" type="Sprite2D" parent="Stone" unique_id=939405478]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Stone" unique_id=770705484]
+shape = SubResource("CircleShape2D_b8d81")
+
+[node name="Statue" type="Area2D" parent="." unique_id=2128534592]
+
+[node name="Sprite2D" type="Sprite2D" parent="Statue" unique_id=1830390931]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Statue" unique_id=181271114]
+
+[node name="Door" type="StaticBody2D" parent="." unique_id=756005754]
+
+[node name="Sprite2D" type="Sprite2D" parent="Door" unique_id=1116238419]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Door" unique_id=1342720775]
+
+[node name="Sign" type="Area2D" parent="." unique_id=1206751384]
+
+[node name="Sprite2D" type="Sprite2D" parent="Sign" unique_id=1348936998]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Sign" unique_id=1533642308]
