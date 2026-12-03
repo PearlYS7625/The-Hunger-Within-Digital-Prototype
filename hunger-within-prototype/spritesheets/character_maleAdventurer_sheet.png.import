@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://23501sm3gi35"
-path="res://.godot/imported/tile_0112.png-c7760cf33f33d722b14c06eb06f86bdb.ctex"
+uid="uid://1x1e7c2ohudd"
+path="res://.godot/imported/character_maleAdventurer_sheet.png-de915dd913a2468f6ea22caf1b406f85.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://tile_0112.png"
-dest_files=["res://.godot/imported/tile_0112.png-c7760cf33f33d722b14c06eb06f86bdb.ctex"]
+source_file="res://spritesheets/character_maleAdventurer_sheet.png"
+dest_files=["res://.godot/imported/character_maleAdventurer_sheet.png-de915dd913a2468f6ea22caf1b406f85.ctex"]
 
 [params]
 
