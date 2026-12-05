@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://bs6vrskrok31o"]
+
+[ext_resource type="Texture2D" uid="uid://by4x1cjlo8rmv" path="res://assets/PNG/gray.png" id="1_hmdus"]
+[ext_resource type="Script" uid="uid://15i5y4lj0fvl" path="res://scenes/stone.gd" id="1_tuldt"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0chhq"]
+size = Vector2(54, 52)
+
+[node name="Stone" type="CharacterBody2D" unique_id=1629496464]
+script = ExtResource("1_tuldt")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=664572591]
+scale = Vector2(0.75, 0.75)
+texture = ExtResource("1_hmdus")
+region_enabled = true
+region_rect = Rect2(668, 32, 72, 68)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1855780386]
+shape = SubResource("RectangleShape2D_0chhq")
