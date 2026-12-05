@@ -1,6 +1,7 @@
 [gd_scene format=4 uid="uid://yysy027suu0n"]
 
 [ext_resource type="Texture2D" uid="uid://70noueffua6s" path="res://assets/PNG/floor_stone_pattern.png" id="1_2kb6a"]
+[ext_resource type="Script" uid="uid://dxtnxr07ciluj" path="res://scenes/puzzle_room.gd" id="1_d3b1p"]
 [ext_resource type="Texture2D" uid="uid://7f0rx21kpoj3" path="res://assets/PNG/wall_brick_stone_center.png" id="2_b8d81"]
 [ext_resource type="PackedScene" uid="uid://bs6vrskrok31o" path="res://scenes/stone.tscn" id="3_0chhq"]
 [ext_resource type="PackedScene" uid="uid://4e373sfj7pqr" path="res://scenes/statue.tscn" id="4_2cw5n"]
@@ -53,6 +54,7 @@ size = Vector2(100, 100)
 
 [node name="PuzzleRoom" type="Node2D" unique_id=1304576596]
 y_sort_enabled = true
+script = ExtResource("1_d3b1p")
 
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=185575505]
 z_index = -1
@@ -102,9 +104,9 @@ texture = ExtResource("6_1yat5")
 shape = SubResource("RectangleShape2D_2cw5n")
 
 [node name="Sign" type="Area2D" parent="." unique_id=1206751384]
-position = Vector2(0, -24)
+position = Vector2(288, -24)
 script = ExtResource("7_7aq0l")
-message = "Maybe the colors mean something..."
+message = "Maybe the colors mean something... (psst... if you need to restart hit the 'R' key)"
 
 [node name="Sprite2D" type="Sprite2D" parent="Sign" unique_id=1348936998]
 scale = Vector2(2, 2)
@@ -139,7 +141,6 @@ autowrap_mode = 3
 [node name="Player" parent="." unique_id=1899109703 instance=ExtResource("5_2cw5n")]
 z_index = 1
 position = Vector2(0, -32)
-script = null
 
 [node name="Camera2D" type="Camera2D" parent="Player" unique_id=2004385807]
 z_index = 1
