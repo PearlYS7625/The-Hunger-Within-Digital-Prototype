@@ -1,7 +1,14 @@
+
+[gd_scene format=3 uid="uid://cyimwnl1gdg1e"]
+
+[ext_resource type="Script" path="res://scripts/player.gd" id="1_v6fml"]
+[ext_resource type="Texture2D" path="res://spritesheets/character_maleAdventurer_sheet.png" id="2_v6fml"]
+]}
 [gd_scene format=3 uid="uid://bcieyy1qrahda"]
 
 [ext_resource type="Script" uid="uid://010ybgf1y0fh" path="res://scripts/Player.gd" id="1_v6fml"]
 [ext_resource type="Texture2D" uid="uid://1x1e7c2ohudd" path="res://spritesheets/character_maleAdventurer_sheet.png" id="2_v6fml"]
+
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_3li8b"]
 atlas = ExtResource("2_v6fml")
@@ -50,15 +57,27 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_o5qli"]
+
+size = Vector2(70, 95)
+]}
 size = Vector2(84, 104)
+
 
 [node name="Player" type="CharacterBody2D" unique_id=1899109703]
 script = ExtResource("1_v6fml")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2111262924]
+
+z_index = 1
+scale = Vector2(0.75, 0.75)
+]}
+
 sprite_frames = SubResource("SpriteFrames_yf5fn")
 animation = &"walk_up"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1014043990]
 position = Vector2(0, 12)
+
+scale = Vector2(0.75, 0.75)
+]}
 shape = SubResource("RectangleShape2D_o5qli")
