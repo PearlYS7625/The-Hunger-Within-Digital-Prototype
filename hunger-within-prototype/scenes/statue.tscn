@@ -2,12 +2,17 @@
 
 [ext_resource type="Texture2D" uid="uid://d2e4605sbnnx0" path="res://assets/PNG/pixil-layer-Background - Frame1.png" id="1_j1qx7"]
 [ext_resource type="Script" uid="uid://c64sty05nrpho" path="res://scenes/statue.gd" id="1_sxr8y"]
+[ext_resource type="Texture2D" uid="uid://dumkwxug4cufp" path="res://assets/PNG/floor_stone_grate.png" id="2_6wwjp"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_tsssr"]
 size = Vector2(50, 54)
 
 [node name="Statue" type="Area2D" unique_id=705937197]
 script = ExtResource("1_sxr8y")
+
+[node name="Plate" type="Sprite2D" parent="." unique_id=1614877486]
+position = Vector2(0, 64)
+texture = ExtResource("2_6wwjp")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1963945685]
 scale = Vector2(1.1, 1.1)
@@ -16,4 +21,5 @@ region_enabled = true
 region_rect = Rect2(680, 493, 43, 48)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=688650964]
+position = Vector2(0, 64)
 shape = SubResource("RectangleShape2D_tsssr")
