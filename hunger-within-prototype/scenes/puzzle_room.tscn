@@ -4,11 +4,11 @@
 [ext_resource type="Texture2D" uid="uid://7f0rx21kpoj3" path="res://assets/PNG/wall_brick_stone_center.png" id="2_b8d81"]
 [ext_resource type="PackedScene" uid="uid://bs6vrskrok31o" path="res://scenes/stone.tscn" id="3_0chhq"]
 [ext_resource type="PackedScene" uid="uid://4e373sfj7pqr" path="res://scenes/statue.tscn" id="4_2cw5n"]
-[ext_resource type="PackedScene" uid="uid://cyimwnl1gdg1e" path="res://scenes/Player.tscn" id="5_2cw5n"]
-[ext_resource type="Script" uid="uid://bynaihhvwxsa4" path="res://scenes/door.gd" id="5_fh0ta"]
+[ext_resource type="PackedScene" uid="uid://bm4mlvikhbhlu" path="res://scenes/playerController.tscn" id="5_2cw5n"]
+[ext_resource type="Script" uid="uid://bynaihhvwxsa4" path="res://scripts/door.gd" id="5_fh0ta"]
 [ext_resource type="Texture2D" uid="uid://cdkevd2qv83ev" path="res://assets/PNG/door_metal_gate_lock.png" id="6_1yat5"]
 [ext_resource type="Texture2D" uid="uid://cob4216nlkw5h" path="res://assets/PNG/pixil-frame-0.png" id="7_1yat5"]
-[ext_resource type="Script" uid="uid://cwqvf7pvjcevs" path="res://scenes/sign.gd" id="7_7aq0l"]
+[ext_resource type="Script" uid="uid://cwqvf7pvjcevs" path="res://scripts/sign.gd" id="7_7aq0l"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_b8d81"]
 texture = ExtResource("1_2kb6a")

@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://bs6vrskrok31o"]
 
 [ext_resource type="Texture2D" uid="uid://by4x1cjlo8rmv" path="res://assets/PNG/gray.png" id="1_hmdus"]
-[ext_resource type="Script" uid="uid://15i5y4lj0fvl" path="res://scenes/stone.gd" id="1_tuldt"]
+[ext_resource type="Script" uid="uid://15i5y4lj0fvl" path="res://scripts/stone.gd" id="1_tuldt"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0chhq"]
 size = Vector2(54, 52)
