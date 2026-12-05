@@ -40,3 +40,10 @@ func _physics_process(delta: float) -> void:
 			restart_level()
 
 	move_and_slide()
+
+# push stones the player walks into
+	for i in get_slide_collision_count():
+		var hit = get_slide_collision(i)
+		var other = hit.get_collider()
+		if other and other.has_method("push"):
+			other.push(-hit.get_normal())

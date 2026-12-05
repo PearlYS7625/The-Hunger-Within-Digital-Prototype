@@ -2,7 +2,7 @@ extends Area2D
 
 @export_multiline var message := "Write your cryptic hint here."
 
-var player_near := true
+var player_near := false
 
 func _ready() -> void:
 	body_entered.connect(_on_enter)
